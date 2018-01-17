@@ -10,12 +10,12 @@
 - content table<br>
 content table<br>
 {<br>
-    "user_id" : 유저 id,<br>
+<p>    "user_id" : 유저 id,<br>
     "content_id" : 게시글 id,<br>
     "type" : 게시글 타입,<br>
     "timestamp" : 시간,<br>
     "likers" : [ "user_id", ...],<br>
-    "likers_num" : int<br>
+    "likers_num" : int</p><br>
 }<br>
 
 - following table<br>
