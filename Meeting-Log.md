@@ -20,22 +20,33 @@
 - video table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"content_id" : 게시글 id,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"path" : 동영상 경로,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"path" : 동영상 경로<br>
 }
+
 - image table
+{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"content_id" : 게시글 id,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"path" : 이미지 경로<br>
+}
+
 - text table
+{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"content_id" : 게시글 id,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"text" : 텍스트<br>
+}
+
 
 - following table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : users.user_id,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"following" : [ user_id, user_id, ... ]<br>
-}<br>
+}
 
 - follower table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : users.user_id,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"followers" : [ user_id, user_id, ... ]<br>
-}<br>
+}
 
 - user table<br>
 {<br>
