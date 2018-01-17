@@ -8,7 +8,6 @@
 ###### coding convention 결정
 ###### DB 설계
 - content table<br>
-content table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : 유저 id,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"content_id" : 게시글 id,<br>
@@ -19,21 +18,18 @@ content table<br>
 }<br>
 
 - following table<br>
-following table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : users.user_id,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"following" : [ user_id, user_id, ... ]<br>
 }<br>
 
 - follower table<br>
-follower table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : users.user_id,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"followers" : [ user_id, user_id, ... ]<br>
 }<br>
 
 - user table<br>
-user table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : 유저 key,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"name" : 이름,<br>
