@@ -15,7 +15,15 @@
 &nbsp;&nbsp;&nbsp;&nbsp;"timestamp" : 시간,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"likers" : [ "user_id", ...],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"likers_num" : int<br>
-}<br>
+}
+
+- video table<br>
+{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"content_id" : 게시글 id,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"path" : 동영상 경로,<br>
+}
+- image table
+- text table
 
 - following table<br>
 {<br>
@@ -33,4 +41,5 @@
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : 유저 key,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"name" : 이름,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;~~~~<br>
 }
