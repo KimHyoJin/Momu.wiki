@@ -15,26 +15,26 @@ content table<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"type" : 게시글 타입,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"timestamp" : 시간,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"likers" : [ "user_id", ...],<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"likers_num" : int</p><br>
+&nbsp;&nbsp;&nbsp;&nbsp;"likers_num" : int<br>
 }<br>
 
 - following table<br>
 following table<br>
 {<br>
-    "user_id" : users.user_id,<br>
-    "following" : [ user_id, user_id, ... ]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"user_id" : users.user_id,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"following" : [ user_id, user_id, ... ]<br>
 }<br>
-<br>
+
 - follower table<br>
 follower table<br>
 {<br>
-    "user_id" : users.user_id,<br>
-    "followers" : [ user_id, user_id, ... ]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"user_id" : users.user_id,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"followers" : [ user_id, user_id, ... ]<br>
 }<br>
-<br>
+
 - user table<br>
 user table<br>
 {<br>
-     "user_id" : 유저 key,<br>
-    "name" : 이름,<br>
-}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"user_id" : 유저 key,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"name" : 이름,<br>
+}
