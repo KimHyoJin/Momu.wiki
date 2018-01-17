@@ -7,34 +7,34 @@
 - 피드 구성 : 유혁
 ###### coding convention 결정
 ###### DB 설계
-- content table
-content table
-{
-    "user_id" : 유저 id,
-    "content_id" : 게시글 id,
-    "type" : 게시글 타입,
-    "timestamp" : 시간,
-    "likers" : [ "user_id", ...],
-    "likers_num" : int
-}
-
-- following table
-following table
-{
-    "user_id" : users.user_id,
-    "following" : [ user_id, user_id, ... ]
-}
-
-- follower table
-follower table
-{
-    "user_id" : users.user_id,
-    "followers" : [ user_id, user_id, ... ]
-}
-
-- user table
-user table
-{
-     "user_id" : 유저 key,
-    "name" : 이름,
-}
+- content table<br>
+content table<br>
+{<br>
+    "user_id" : 유저 id,<br>
+    "content_id" : 게시글 id,<br>
+    "type" : 게시글 타입,<br>
+    "timestamp" : 시간,<br>
+    "likers" : [ "user_id", ...],<br>
+    "likers_num" : int<br>
+}<br>
+<br>
+- following table<br>
+following table<br>
+{<br>
+    "user_id" : users.user_id,<br>
+    "following" : [ user_id, user_id, ... ]<br>
+}<br>
+<br>
+- follower table<br>
+follower table<br>
+{<br>
+    "user_id" : users.user_id,<br>
+    "followers" : [ user_id, user_id, ... ]<br>
+}<br>
+<br>
+- user table<br>
+user table<br>
+{<br>
+     "user_id" : 유저 key,<br>
+    "name" : 이름,<br>
+}<br>
