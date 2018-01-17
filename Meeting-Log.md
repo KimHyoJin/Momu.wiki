@@ -23,13 +23,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;"path" : 동영상 경로<br>
 }
 
-- image table
+- image table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"content_id" : 게시글 id,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"path" : 이미지 경로<br>
 }
 
-- text table
+- text table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"content_id" : 게시글 id,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"text" : 텍스트<br>
