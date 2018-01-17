@@ -17,7 +17,7 @@ content table<br>
     "likers" : [ "user_id", ...],<br>
     "likers_num" : int<br>
 }<br>
-<br>
+
 - following table<br>
 following table<br>
 {<br>
