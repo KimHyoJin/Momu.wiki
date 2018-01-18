@@ -3,6 +3,9 @@
 Header, Response Format, Exception
 
 ### Header
+| Name  | Value  |
+|---|---|
+| Content-Type  |  application/json  |
 
 ### Response Format
 The code/message follows http response type. Result contains specific values
@@ -19,5 +22,5 @@ The code/message follows http response type. Result contains specific values
 
 
 ## API List
-[POST API](https://github.com/KimHyoJin/Momu/wiki/Post-API)
-[Feed API](https://github.com/KimHyoJin/Momu/wiki/Feed-API)
+[POST API](https://github.com/KimHyoJin/Momu/wiki/Post-API)    
+[Feed API](https://github.com/KimHyoJin/Momu/wiki/Feed-API) 
