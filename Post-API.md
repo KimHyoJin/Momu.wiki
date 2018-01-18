@@ -68,3 +68,18 @@ ex) type = 3 : image + video
     "message" : "success"
 }
 ~~~
+
+
+## delete post
+### Request
+| Method  | URL  |
+|---|---|
+| GET  |  /api/post/delete&postId={postId}  |
+
+### Response
+~~~json
+{
+    "code" : 200,
+    "message" : "success"
+}
+~~~
