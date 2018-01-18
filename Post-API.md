@@ -61,13 +61,6 @@ ex) type = 3 : image + video
 
 ex) type = 3 : image + video
 
-#### type
-0 : text
-1 : image
-2 : video
-
-ex) type = 3 : image + video
-
 ### Response
 ~~~json
 {
