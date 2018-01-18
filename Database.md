@@ -22,7 +22,7 @@ using MongoDB
 ~~~json
 {
     "user_id" : "users.user_id",
-    "followers" : [ "user_id", "user_id", ... ]
+    "follower" : [ "user_id", "user_id", ... ]
 }
 ~~~
 
