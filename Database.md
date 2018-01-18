@@ -33,25 +33,10 @@ using MongoDB
     "user_id" : "user id",
      "post_id" : "post id", 
     "text" : "text in post ",
-    "post_type" : "post type",
+    "content_path" : ["path of content 1", "path of content 2", ... ],
     "timestamp" : "timestamp for post",
     "likers" : [ "user_id", ... ],
     "likers_num" : "int"
  }
 ~~~
 
-## Video DB
-~~~json
-{
-    "post_id" : "post id",
-    "path" : "video path"
-}
-~~~
-
-## Image DB
-~~~json
-{
-    "post_id" : "post id",
-    "path" : "image path"
-}
-~~~
