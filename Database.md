@@ -13,16 +13,16 @@ using MongoDB
 ## Following DB
 ~~~json
 {
-    "user_id" : "user.user_id,"
-    "following" : [ "user_id", user_id, ... ]
+    "user_id" : "user.user_id",
+    "following" : [ "user_id", "user_id", ... ]
 }
 ~~~
 
 ## Follower DB
 ~~~json
 {
-    "user_id" : users.user_id,
-    "followers" : [ "user_id", user_id, ... ]
+    "user_id" : "users.user_id",
+    "followers" : [ "user_id", "user_id", ... ]
 }
 ~~~
 
