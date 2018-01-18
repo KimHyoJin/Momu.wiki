@@ -23,5 +23,8 @@ ex) type = 3 : image + video
 {
     "code" : 200,
     "message" : "success"
+    "result" : {
+        "post_id" : 0
+    }
 }
 ~~~
