@@ -13,7 +13,7 @@
 |---|---|
 | writer_id  | user's uniq id |
 | text | the text of post |
-| content_path | Array of content's path |
+| contents_path | Array of content's path |
 
 ### Response
 ~~~json
