@@ -37,9 +37,9 @@ The maximum number of feeds is ten.
 | likers | a list of likers (user_id) |
 | likers_num | the number of likers |
 
-## Get a media
+## Get media files
 
-Request a media file of a post.
+Request media files of a post.
 
 ### Request
 | Method | URL |
@@ -58,7 +58,7 @@ Request a media file of a post.
     "code" : 200,
     "message" : "success",
     "result" : {
-        "media" : "a file of requested media"
+        "media" : [ "a file of requested media", ... ]
     }
 }
 ~~~
