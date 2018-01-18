@@ -19,6 +19,7 @@ The code/message follows http response type. Result contains specific values
 }
 ~~~
 
+### Exception
 
 
 ## API List
