@@ -1,5 +1,7 @@
 ## Feed API list
 * [Get feeds](https://github.com/KimHyoJin/Momu/wiki/Feed-API#get-feeds)
+* [Get a post](https://github.com/KimHyoJin/Momu/wiki/Feed-API#get-a-post)
+* [Get a thumbnail](https://github.com/KimHyoJin/Momu/wiki/Feed-API#get-a-thumbnail)
 * [Get a media](https://github.com/KimHyoJin/Momu/wiki/Feed-API#get-a-media)
 
 ## Get feeds
@@ -25,23 +27,68 @@ The maximum number of feeds is ten.
     "code" : 200,
     "message" : "success",
     "result" : {
-        "posts" : [ { "post" }, { "post" }, ... ]
+        "posts" : [ "post_id", "post_id", ... ]
     }
 }
 ~~~
 
-#### Post
-| Name | Value |
+## Get a post
+
+Request a post.
+
+### Request
+| Method | URL |
 |---|---|
-| user_id | writer's id |
-| user_name | writer's name |
-| prof_path | profile image of the writer |
-| post_id | post's id |
-| text | text in the post |
-| contents_path | Sorted array of file paths |
-| timestampe | timestamp for the post |
-| likers | a list of likers (user_id) |
-| likers_num | the number of likers |
+| POST | /api/feed/get_post |
+
+### Param
+| Name | Value |
+| --- | --- |
+| post_id | id of the post |
+
+### Response
+~~~json
+{
+    "code" : 200,
+    "message" : "success",
+    "result" : {
+        "user_id" : "writer's id",
+        "user_name" : "writer's name",
+        "prof_path" : "profile path of the writer",
+        "post_id" : "post's id",
+        "text" : "text in the post",
+        "contents_path" : "Sorted array of file paths",
+        "timestamp" : "timestamp for the post",
+        "likers" : "a list of likers (user_id)",
+        "likers_num" : "the number of likers"
+    }
+}
+~~~
+
+## Get a thumbnail
+
+Request a thumbnail of a media file.
+
+### Request
+| Method | URL |
+|---|---|
+| POST | /api/feed/get_thumbnail|
+
+### Param
+| Name | Value |
+| --- | --- |
+| path | path of a media file requested |
+
+### Response
+~~~json
+{
+    "code" : 200,
+    "message" : "success",
+    "result" : {
+        "thumbnail" : "a thumbnail of requested media"
+    }
+}
+~~~
 
 ## Get a media
 
