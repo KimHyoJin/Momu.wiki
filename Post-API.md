@@ -1,4 +1,9 @@
-## upload post
+## Feed API list
+* [Upload Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#upload-post)
+* [Modify Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#modify-post)
+* [Delete Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#delete-post)
+
+## Upload Post
 ### Request
 | Method  | URL  |
 |---|---|
@@ -8,21 +13,7 @@
 |---|---|
 | writer_id  | user's uniq id |
 | text | the text of post |
-| content | content of post |
-
-#### content
-| Name |  Value |
-|---|---|
-| type  | type of content |
-| path | path of content |
-
-##### type
-0 : text
-1 : image
-2 : video
-
-ex) type = 3 : image + video
-
+| content_path | Array of content's path |
 
 ### Response
 ~~~json
@@ -35,7 +26,7 @@ ex) type = 3 : image + video
 }
 ~~~
 
-## modify post
+## Modify Post
 ### Request
 | Method  | URL  |
 |---|---|
@@ -46,20 +37,7 @@ ex) type = 3 : image + video
 | post_id  | post Id to modify |
 | modifier_id | modifier's user Id |
 | text | text of post |
-| content | content of post |
-
-#### content
-| Name |  Value |
-|---|---|
-| type  | type of content |
-| path | path of content |
-
-##### type
-0 : text
-1 : image
-2 : video
-
-ex) type = 3 : image + video
+| content_path | Array of content's path |
 
 ### Response
 ~~~json
@@ -70,7 +48,7 @@ ex) type = 3 : image + video
 ~~~
 
 
-## delete post
+## Delete Post
 ### Request
 | Method  | URL  |
 |---|---|
