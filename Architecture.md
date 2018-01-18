@@ -6,7 +6,7 @@ using MongoDB
     "user_id" : userId,
      "content_id" : postId,     
     "text" : text in post     
-    "postType" : postType,     
+    "post_type" : postType,     
     "timestamp" : timestamp for post,     
     "likers" : [ "user_id", ...],     
     "likers_num" : int
