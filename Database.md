@@ -1,6 +1,6 @@
 # Database
 using MongoDB
-## Post DB
+## Content DB
 ~~~json
 { 
     "user_id" : "user id",
