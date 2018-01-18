@@ -1,28 +1,19 @@
-## upload post
+## Get feeds
+
+Request feeds.  
+Feeds are sorted by time stamp with descending order.  
+The maximum number of feeds is ten.
+
 ### Request
-| Method  | URL  |
+| Method | URL |
 |---|---|
-| POST  |  /api/post/upload  |
+| POST | /api/feed/get_feeds |
+
 ### Param
-| Name |  Value |
-|---|---|
-| writer_id  | user's uniq id |
-| text | the text of post |
-| content | content of post |
-
-#### content
-| Name |  Value |
-|---|---|
-| type  | type of content |
-| path | path of content |
-
-##### type
-0 : text
-1 : image
-2 : video
-
-ex) type = 3 : image + video
-
+| Name | Value |
+| --- | --- |
+| user_id | requester's user_id |
+| page | page number of feeds (default: 0) |
 
 ### Response
 ~~~json
@@ -30,41 +21,44 @@ ex) type = 3 : image + video
     "code" : 200,
     "message" : "success",
     "result" : {
-        "post_id" : 0
+        "posts" : [ { "post" }, { "post" }, ... ]
     }
 }
 ~~~
 
-## modify post
+#### Post
+| Name | Value |
+|---|---|
+| user_id | writer's id |
+| post_id | post's id |
+| text | text in the post |
+| post_type | post type |
+| timestampe | timestamp for the post |
+| likers | a list of likers (user_id) |
+| likers_num | the number of likers |
+
+## Get a media
+
+Request a media file of a post.
+
 ### Request
-| Method  | URL  |
+| Method | URL |
 |---|---|
-| POST  |  /api/post/modify  |
+| POST | /api/feed/get_media |
+
 ### Param
-| Name |  Value |
-|---|---|
-| post_id  | post Id to modify |
-| modifier_id | modifier's user Id |
-| text | text of post |
-| content | content of post |
-
-#### content
-| Name |  Value |
-|---|---|
-| type  | type of content |
-| path | path of content |
-
-##### type
-0 : text
-1 : image
-2 : video
-
-ex) type = 3 : image + video
+| Name | Value |
+| --- | --- |
+| type | type of media |
+| post_id | post id of request |
 
 ### Response
 ~~~json
 {
     "code" : 200,
-    "message" : "success"
+    "message" : "success",
+    "result" : {
+        "media" : "a file of requested media"
+    }
 }
 ~~~
