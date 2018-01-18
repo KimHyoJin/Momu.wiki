@@ -42,7 +42,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;"followers" : [ user_id, user_id, ... ]<br>
 }
 
-- user table<br>
+- users table<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"user_id" : 유저 key,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"name" : 이름,<br>
