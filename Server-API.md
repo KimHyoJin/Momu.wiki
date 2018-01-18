@@ -4,6 +4,7 @@ Header, Response Format, Exception
 
 ## API for Post
 ### upload post
+#### Request
 | Method  | URL  |
 |---|---|
 | POST  |  /api/post/upload  |
@@ -12,6 +13,9 @@ Header, Response Format, Exception
 |---|---|
 | param1  | value1  |
 | param2 | value2 |
+
+#### Response
+(response 형식이 어떻게 되는지)
 
 
 ### {API name}
