@@ -1,9 +1,9 @@
-### upload post
-#### Request
+## upload post
+### Request
 | Method  | URL  |
 |---|---|
 | POST  |  /api/post/upload  |
-#### Param
+### Param
 | Name |  Value |
 |---|---|
 | userId  | user's uniq id |
@@ -11,7 +11,7 @@
 | type | type of post |
 | path | the path of post's content. it exist when type involves image or video |
 
-##### type
+#### type
 0 : text
 1 : image
 2 : video
