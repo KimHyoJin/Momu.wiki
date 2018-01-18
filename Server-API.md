@@ -11,11 +11,25 @@ Header, Response Format, Exception
 #### Param
 | Name |  Value |
 |---|---|
-| param1  | value1  |
-| param2 | value2 |
+| userId  | user's uniq id |
+| text | the text of post |
+| type | type of post |
+| path | the path of post's content. it exist when type involves image or video |
+
+##### type
+0 : text
+1 : image
+2 : video
+
+ex) type = 3 : image + video
 
 #### Response
-(response 형식이 어떻게 되는지)
+~~~json
+{
+code : 200
+message : success
+}
+~~~
 
 
 ### {API name}
