@@ -1,4 +1,4 @@
-## Feed API list
+## Post API list
 * [Upload Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#upload-post)
 * [Modify Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#modify-post)
 * [Delete Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#delete-post)
