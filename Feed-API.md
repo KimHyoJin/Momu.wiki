@@ -1,6 +1,6 @@
 ## Feed API list
 * [Get feeds](https://github.com/KimHyoJin/Momu/wiki/Feed-API#get-feeds)
-* [Get media files](https://github.com/KimHyoJin/Momu/wiki/Feed-API#get-media-files)
+* [Get a media](https://github.com/KimHyoJin/Momu/wiki/Feed-API#get-a-media)
 
 ## Get feeds
 
@@ -36,14 +36,14 @@ The maximum number of feeds is ten.
 | user_id | writer's id |
 | post_id | post's id |
 | text | text in the post |
-| post_type | post type |
+| contents_path | Sorted array of file paths |
 | timestampe | timestamp for the post |
 | likers | a list of likers (user_id) |
 | likers_num | the number of likers |
 
-## Get media files
+## Get a media
 
-Request media files of a post.
+Request a media file of a post.
 
 ### Request
 | Method | URL |
@@ -53,8 +53,7 @@ Request media files of a post.
 ### Param
 | Name | Value |
 | --- | --- |
-| type | type of media |
-| post_id | post id of request |
+| path | path of request |
 
 ### Response
 ~~~json
@@ -62,7 +61,7 @@ Request media files of a post.
     "code" : 200,
     "message" : "success",
     "result" : {
-        "media" : [ "a file of requested media", ... ]
+        "media" : "a file of requested media"
     }
 }
 ~~~
