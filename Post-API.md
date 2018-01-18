@@ -21,7 +21,7 @@ ex) type = 3 : image + video
 #### Response
 ~~~json
 {
-code : 200
-message : success
+    "code" : 200,
+    "message" : "success"
 }
 ~~~
