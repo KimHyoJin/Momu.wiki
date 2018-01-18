@@ -34,6 +34,8 @@ The maximum number of feeds is ten.
 | Name | Value |
 |---|---|
 | user_id | writer's id |
+| user_name | writer's name |
+| prof_path | profile image of the writer |
 | post_id | post's id |
 | text | text in the post |
 | contents_path | Sorted array of file paths |
