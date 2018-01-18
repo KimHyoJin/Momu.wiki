@@ -37,7 +37,7 @@
 | post_id  | post Id to modify |
 | modifier_id | modifier's user Id |
 | text | text of post |
-| content_path | Array of content's path |
+| content_path | Array of contents' path |
 
 ### Response
 ~~~json
