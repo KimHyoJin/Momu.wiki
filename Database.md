@@ -6,6 +6,7 @@ using MongoDB
 {
     "user_id" : "user id",
     "name" : "name",
+    "prof_path" : "path of profile image",
     ~~~~
 }
 ~~~
