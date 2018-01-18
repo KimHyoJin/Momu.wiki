@@ -33,7 +33,7 @@ using MongoDB
     "user_id" : "user id",
      "post_id" : "post id", 
     "text" : "text in post ",
-    "content_path" : ["path of content 1", "path of content 2", ... ],
+    "contents_path" : ["path of content 1", "path of content 2", ... ],
     "timestamp" : "timestamp for post",
     "likers" : [ "user_id", ... ],
     "likers_num" : "int"
