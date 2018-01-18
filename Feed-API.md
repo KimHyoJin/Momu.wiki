@@ -39,7 +39,7 @@ Request a post.
 ### Request
 | Method | URL |
 |---|---|
-| POST | /api/feed/get_post |
+| GET | /api/feed/get_post |
 
 ### Param
 | Name | Value |
@@ -72,7 +72,7 @@ Request a thumbnail of a media file.
 ### Request
 | Method | URL |
 |---|---|
-| POST | /api/feed/get_thumbnail|
+| GET | /api/feed/get_thumbnail|
 
 ### Param
 | Name | Value |
@@ -97,7 +97,7 @@ Request a media file of a post.
 ### Request
 | Method | URL |
 |---|---|
-| POST | /api/feed/get_media |
+| GET | /api/feed/get_media |
 
 ### Param
 | Name | Value |
