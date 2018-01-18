@@ -22,7 +22,7 @@ ex) type = 3 : image + video
 ~~~json
 {
     "code" : 200,
-    "message" : "success"
+    "message" : "success",
     "result" : {
         "post_id" : 0
     }
