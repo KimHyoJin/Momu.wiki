@@ -59,7 +59,6 @@ Request a post.
         "text" : "text in the post",
         "contents_path" : "Sorted array of file paths",
         "timestamp" : "timestamp for the post",
-        "likers" : "a list of likers (user_id)",
         "likers_num" : "the number of likers"
     }
 }
