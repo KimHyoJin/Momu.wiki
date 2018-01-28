@@ -1,8 +1,8 @@
 ## Member API list
 * [Sign In](https://github.com/KimHyoJin/Momu/wiki/Member-API#sign-in)
-* [Sign Up](https://github.com/KimHyoJin/Momu/wiki/Member-API#modify-post)
-* [Get Member Info](https://github.com/KimHyoJin/Momu/wiki/Member-API#delete-post)
-* [Check Redundant Id](https://github.com/KimHyoJin/Momu/wiki/Member-API#delete-post)
+* [Sign Up](https://github.com/KimHyoJin/Momu/wiki/Member-API#sign-up)
+* [Get Member Info](https://github.com/KimHyoJin/Momu/wiki/Member-API#get-member-info)
+* [Check Redundant Id](https://github.com/KimHyoJin/Momu/wiki/Member-API#check-redundatn-id)
 
 ## Sign In
 ### Request
