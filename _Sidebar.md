@@ -3,7 +3,7 @@
   * [Database](https://github.com/KimHyoJin/Momu/wiki/Database)
 * [Meeting Log](https://github.com/KimHyoJin/Momu/wiki/Meeting-Log)
 * [Server API](https://github.com/KimHyoJin/Momu/wiki/Server-API)
-  * [Sign-in/up API](https://github.com/KimHyoJin/Momu/wiki/Server-API)
+  * [Member API](https://github.com/KimHyoJin/Momu/wiki/Member-API)
   * [Following/Follower API](https://github.com/KimHyoJin/Momu/wiki/Server-API)
   * [Post API](https://github.com/KimHyoJin/Momu/wiki/Post-API)
   * [Feed API](https://github.com/KimHyoJin/Momu/wiki/Feed-API)
