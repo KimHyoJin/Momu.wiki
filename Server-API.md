@@ -1,27 +1,63 @@
-## API Common Feature
-여기에는 common feature를 적을 예정입니다.
-Header, Response Format, Exception
+## Post API list
+* [Upload Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#upload-post)
+* [Modify Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#modify-post)
+* [Delete Post](https://github.com/KimHyoJin/Momu/wiki/Post-API#delete-post)
 
-### Header
-| Name  | Value  |
+## Upload Post
+### Request
+| Method  | URL  |
 |---|---|
-| Content-Type  |  application/json  |
+| POST  |  /api/post/upload  |
+### Param
+| Name |  Value |
+|---|---|
+| writer_id  | user's uniq id |
+| text | the text of post |
+| contents_path | Array of content's path |
 
-### Response Format
-The code/message follows http response type. Result contains specific values
+### Response
 ~~~json
 {
     "code" : 200,
     "message" : "success",
     "result" : {
-        "result1" : "result1's value"
+        "post_id" : 0
     }
 }
 ~~~
 
-### Exception
+## Modify Post
+### Request
+| Method  | URL  |
+|---|---|
+| POST  |  /api/post/modify  |
+### Param
+| Name |  Value |
+|---|---|
+| post_id  | post Id to modify |
+| modifier_id | modifier's user Id |
+| text | text of post |
+| content_path | Array of contents' path |
+
+### Response
+~~~json
+{
+    "code" : 200,
+    "message" : "success"
+}
+~~~
 
 
-## API List
-[POST API](https://github.com/KimHyoJin/Momu/wiki/Post-API)    
-[Feed API](https://github.com/KimHyoJin/Momu/wiki/Feed-API) 
+## Delete Post
+### Request
+| Method  | URL  |
+|---|---|
+| GET  |  /api/post/delete&postId={postId}  |
+
+### Response
+~~~json
+{
+    "code" : 200,
+    "message" : "success"
+}
+~~~
