@@ -2,7 +2,7 @@
 * [Sign In](https://github.com/KimHyoJin/Momu/wiki/Member-API#sign-in)
 * [Sign Up](https://github.com/KimHyoJin/Momu/wiki/Member-API#sign-up)
 * [Get Member Info](https://github.com/KimHyoJin/Momu/wiki/Member-API#get-member-info)
-* [Check Redundant Id](https://github.com/KimHyoJin/Momu/wiki/Member-API#check-redundatn-id)
+* [Check Redundant Id](https://github.com/KimHyoJin/Momu/wiki/Member-API#check-redundant-Id)
 
 ## Sign In
 ### Request
