@@ -24,7 +24,7 @@
 }
 ~~~
 
-## Follow a friend
+## Follow friend
 ### Request
 | Method  | URL  |
 |---|---|
@@ -43,7 +43,7 @@
 ~~~
 
 
-## Unfollow a friend
+## Unfollow friend
 ### Request
 | Method  | URL  |
 |---|---|
